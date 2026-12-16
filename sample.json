@@ -1,0 +1,132 @@
+[
+  {
+    "id": "renewal",
+    "group": "exact",
+    "relevant": [
+      "renewal-01"
+    ],
+    "baseline": [
+      "renewal-01"
+    ],
+    "candidate": [
+      "renewal-01"
+    ],
+    "candidate_ms": 20
+  },
+  {
+    "id": "maintenance",
+    "group": "exact",
+    "relevant": [
+      "repair-02"
+    ],
+    "baseline": [
+      "repair-02"
+    ],
+    "candidate": [
+      "repair-02"
+    ],
+    "candidate_ms": 21
+  },
+  {
+    "id": "payment",
+    "group": "exact",
+    "relevant": [
+      "payment-03"
+    ],
+    "baseline": [
+      "payment-03"
+    ],
+    "candidate": [
+      "payment-03"
+    ],
+    "candidate_ms": 22
+  },
+  {
+    "id": "badge",
+    "group": "exact",
+    "relevant": [
+      "access-04"
+    ],
+    "baseline": [
+      "access-04"
+    ],
+    "candidate": [
+      "access-04"
+    ],
+    "candidate_ms": 23
+  },
+  {
+    "id": "roster",
+    "group": "exact",
+    "relevant": [
+      "audit-05"
+    ],
+    "baseline": [
+      "audit-05"
+    ],
+    "candidate": [
+      "audit-05"
+    ],
+    "candidate_ms": 24
+  },
+  {
+    "id": "renwal",
+    "group": "typo",
+    "relevant": [
+      "renewal-01"
+    ],
+    "baseline": [],
+    "candidate": [
+      "renewal-01"
+    ],
+    "candidate_ms": 25
+  },
+  {
+    "id": "maintenence",
+    "group": "typo",
+    "relevant": [
+      "repair-02"
+    ],
+    "baseline": [],
+    "candidate": [
+      "repair-02"
+    ],
+    "candidate_ms": 26
+  },
+  {
+    "id": "paymnt",
+    "group": "typo",
+    "relevant": [
+      "payment-03"
+    ],
+    "baseline": [],
+    "candidate": [
+      "payment-03"
+    ],
+    "candidate_ms": 27
+  },
+  {
+    "id": "badgge",
+    "group": "typo",
+    "relevant": [
+      "access-04"
+    ],
+    "baseline": [],
+    "candidate": [
+      "access-04"
+    ],
+    "candidate_ms": 28
+  },
+  {
+    "id": "rostr",
+    "group": "typo",
+    "relevant": [
+      "audit-05"
+    ],
+    "baseline": [],
+    "candidate": [
+      "audit-05"
+    ],
+    "candidate_ms": 29
+  }
+]
